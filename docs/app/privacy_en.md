@@ -27,7 +27,6 @@ If backup is switched on in your phone's Android settings, Google may include th
 - Exact alarms: to ring at the exact minute you chose.
 - Run at start-up: to set your alarms again after the phone restarts.
 - Vibrate and wake lock: to vibrate and light the screen when an alarm rings.
-- Battery settings (optional): the app can open your phone's battery page so alarms are not stopped in the background.
 - Internet: only to show ads and to load the About, How to use, Privacy and Terms pages. Your reminders are never sent.
 
 ## Camera, photos and calls

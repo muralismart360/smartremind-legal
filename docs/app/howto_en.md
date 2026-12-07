@@ -50,5 +50,5 @@
 
 ## If alarms do not ring
 - Allow Notifications and Exact alarms.
-- On Xiaomi, Redmi, Poco, Realme, Oppo and Samsung phones also allow Autostart (or Auto-launch) and set battery to Unrestricted.
+- On Xiaomi, Redmi, Poco, Realme, Oppo, OnePlus, vivo, iQOO, Huawei and Honor phones also allow Autostart (or Auto-launch).
 - Use Settings, Test alarm to check.
