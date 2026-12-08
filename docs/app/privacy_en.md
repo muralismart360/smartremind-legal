@@ -1,11 +1,11 @@
 # Privacy Policy
-Last updated: 30 November 2026. Developer: Smart360. Contact: murali.smart360@gmail.com
+Last updated: 8 December 2026. Developer: Smart360. Contact: murali.smart360@gmail.com
 
 ## Summary
 SmartRemind is an offline reminder app. It has no account and no login. Your reminders, timers and settings stay on your phone. We do not collect, sell or share them.
 
 ## What is stored on your phone
-- The reminders and timers you create (title, date and time, group, priority, notes, amounts, details such as shop or fund name).
+- The reminders and timers you create (title, date and time, group, priority, notes, amounts, details such as shop or provider name).
 - Files you attach (PDF or images) and photos you add to show in an alert. They are copied into the app's private storage.
 - Contact details you type into a reminder, such as another person's name and mobile number.
 - Your name and language, and your app settings.
@@ -27,7 +27,7 @@ If backup is switched on in your phone's Android settings, Google may include th
 - Exact alarms: to ring at the exact minute you chose.
 - Run at start-up: to set your alarms again after the phone restarts.
 - Vibrate and wake lock: to vibrate and light the screen when an alarm rings.
-- Internet: only to show ads and to load the About, How to use, Privacy and Terms pages. Your reminders are never sent.
+- Internet: only to load the About, How to use, Privacy and Terms pages. Your reminders are never sent.
 
 ## Camera, photos and calls
 - Take a photo opens your phone's camera app. Choose from gallery opens the Android photo picker. The app receives only the picture you take or pick.
@@ -38,8 +38,8 @@ If backup is switched on in your phone's Android settings, Google may include th
 - The app may show Google Play's own rating window, or open the Play Store page. Google handles anything you write there.
 - Send feedback opens your email app. We receive only what you choose to send, and use it to answer you and improve the app.
 
-## Advertising
-The free version may show ads from Google AdMob. AdMob may use your device or advertising ID and approximate usage data to show and measure ads, as described in Google's privacy policy: https://policies.google.com/privacy. You can limit ad personalisation in your Android settings. A version without ads does not contact AdMob.
+## No ads
+The app shows no ads and has no advertising software in it. It does not use your advertising ID.
 
 ## Pages inside the app
 The About, How to use, Privacy and Terms screens load their text from this website, so the app needs internet to refresh them. A saved copy is kept for offline use. Nothing about you is sent when a page loads.
@@ -48,7 +48,7 @@ The About, How to use, Privacy and Terms screens load their text from this websi
 SmartRemind is not directed at children under 13 and does not knowingly collect their data.
 
 ## Safety notice
-SmartRemind is a reminder tool. It is reliable with the built-in setup check, but no phone alarm can be guaranteed. For safety-related reminders such as the stove or medicine, please keep a second alert. The app gives no medical advice.
+SmartRemind is a reminder tool. It is reliable with the built-in setup check, but no phone alarm can be guaranteed. For safety-related reminders such as the stove or the motor, please keep a second alert.
 
 ## Your choices and deletion
 There is no account, so there is no account to delete. Delete a reminder inside the app, or uninstall the app to remove everything it stores. Exported backup files are yours to delete.

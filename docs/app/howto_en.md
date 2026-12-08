@@ -2,7 +2,7 @@
 
 ## Add a reminder
 - Tap the green + button.
-- Pick a Group (Health, Money, Work, Home, Other) and, if you like, a Template. A template fills the title and adds the right details, for example fund name for SIP or shop and bill for Warranty.
+- Pick a Group (Bills, Work, Home, Daily needs) and, if you like, a Template. A template fills the title and adds the right details, for example provider for a Bill or shop and bill for Warranty.
 - The screen goes from top to bottom: What to remind, template details, When, Repeat, Early reminders, How to alert, Photo in alert, Notes and files.
 - Set the date and time, then choose a Priority.
 - Tap Save. Tap the ? icons any time to learn what an option does.
@@ -16,16 +16,15 @@
 ## Repeat, end date and times per day
 - Repeat can be Once, Daily, Weekly, Monthly, Yearly or Custom (every few days).
 - Every repeating reminder needs an end date. SmartRemind sets one alert for each repeat up to that date. The green box shows how many alerts will be set.
-- For Daily you can choose Multiple times a day (2 to 6). Example: a medicine 2 times a day for 1 month, or water 4 times a day for 2 months.
+- For Daily you can choose Multiple times a day (2 to 6). Example: check the water tank 2 times a day for 1 month.
 
 ## Early reminders
 - For a date you must not miss, switch on Remind me every day before, choose how many days and the time.
-- Example: EMI on the 5th, 4 days before at 10:00 rings on the 1st to 4th at 10:00, and again on the 5th.
+- Example: rent on the 5th, 4 days before at 10:00 rings on the 1st to 4th at 10:00, and again on the 5th.
 - Tap Done once you have paid: the remaining alerts for that month stop. Not offered for daily repeats.
 
 ## Photo in alert
 - Switch on Show a photo in the alert, then take a photo or pick one from the gallery.
-- For several times a day, add one photo for each time, for example the morning, afternoon and night tablets.
 - Pull the notification down to see the photo large, or tap it to open the alert page.
 - Switch it off to hide the photo. It stays saved in the reminder.
 
